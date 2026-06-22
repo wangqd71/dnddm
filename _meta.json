@@ -1,0 +1,43 @@
+{
+  "name": "dnd-dm-skill",
+  "version": "1.1.9",
+  "description": "D&D 5e AI 地下城主引擎 — 三层架构",
+  "author": "ackiles",
+  "license": "MIT-0",
+  "tags": ["dnd", "dungeon-master", "rpg", "5e", "ai-dm"],
+  "category": "integrations",
+  "min_platform_version": "1.0.0",
+  "files": {
+    "skill": "SKILL.md",
+    "references": [
+      "references/DM_RULES.md",
+      "references/IDENTITY.md",
+      "references/SOUL.md",
+      "references/DM_DEV_GUIDE.md",
+      "references/CHARACTER_CREATION.md",
+      "references/COMBAT_TEMPLATE.md"
+    ],
+    "engine": "dnd-engine/",
+    "api": "dnd-engine/api/",
+    "items": "items/"
+  },
+  "commands": {
+    "/init": "初始化工作目录",
+    "/verify": "校验环境",
+    "/server": "启动API服务",
+    "/roll": "掷骰子（如 /roll 2d6+3）",
+    "/check": "技能检定（如 /check athletics 15）",
+    "/create": "创建角色",
+    "/save": "存档",
+    "/load": "读档",
+    "/party": "查看队伍状态",
+    "/combat": "开始战斗"
+  },
+  "dependencies": {
+    "python": ">=3.10",
+    "packages": ["fastapi", "uvicorn", "pydantic"]
+  },
+  "rules_source": "https://5e.kiwee.top/books.html",
+  "adventures_source": "https://5e.kiwee.top/adventures.html",
+  "reference_skill": "https://clawhub.ai/ackiles/dnd-dm-skill"
+}
